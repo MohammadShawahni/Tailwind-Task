@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "start": "npx @tailwindcss/cli -i ./assets/css/main.css -o ./assets/css/output.css --watch"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
